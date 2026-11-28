@@ -3,41 +3,42 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ahmad Budiman — Tecers Production | AI Workflow Automation (n8n, Docker) &amp; App Developer</title>
-  <meta name="description" content="Portofolio resmi Ahmad Budiman (Tecers Production). AI Workflow Automation Specialist (n8n, Docker, Gotenberg, Telegram Bot), Python/Playwright Automation, dan Google Play Store App Developer." />
+  <title>Tecers Production — Etalase Produk Digital, Otomasi Bisnis &amp; Aplikasi | Ahmad Budiman</title>
+  <meta name="description" content="Etalase resmi Produk Digital & Karya Tecers Production (Ahmad Budiman): Aplikasi Web Kalkulator Anti-Boncos Shopee/TikTok 2026, Bot Gudang AI Telegram & Pricelist PDF (n8n + Docker), serta Game Android Play Store." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #111113;
-      --surface: #18191d;
-      --surface-2: #202228;
-      --border: rgba(255, 255, 255, 0.12);
+      --bg: #0f1014;
+      --surface: #171920;
+      --surface-2: #1f222c;
+      --border: rgba(255, 255, 255, 0.11);
       --text: #f8fafc;
       --muted: #a1a1aa;
       --accent: #ff5c26;
       --accent-2: #ff8a3d;
       --green: #22c55e;
+      --blue: #38bdf8;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
       background:
-        radial-gradient(circle at 88% 8%, rgba(255, 92, 38, 0.18), transparent 34%),
-        radial-gradient(circle at 10% 40%, rgba(255, 138, 61, 0.08), transparent 30%),
+        radial-gradient(circle at 86% 6%, rgba(255, 92, 38, 0.2), transparent 34%),
+        radial-gradient(circle at 12% 35%, rgba(56, 189, 248, 0.08), transparent 32%),
         var(--bg);
       color: var(--text);
       line-height: 1.6;
     }
-    .container { max-width: 1100px; margin: 0 auto; padding: 0 22px; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
 
     /* NAV */
     nav {
       position: sticky; top: 0; z-index: 50;
       backdrop-filter: blur(14px);
-      background: rgba(17, 17, 19, 0.88);
+      background: rgba(15, 16, 20, 0.88);
       border-bottom: 1px solid var(--border);
     }
     .nav-inner {
@@ -67,18 +68,19 @@
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
       padding: 12px 22px; border-radius: 999px; font-weight: 800; text-decoration: none;
       transition: transform 0.16s ease, box-shadow 0.16s ease;
-      cursor: pointer; border: none; font-size: 0.92rem;
+      cursor: pointer; border: none; font-size: 0.9rem;
     }
     .btn:hover { transform: translateY(-2px); }
     .btn-primary {
       background: linear-gradient(90deg, #e84c1e, #ff8533); color: #fff;
-      box-shadow: 0 8px 24px rgba(255, 92, 38, 0.3);
+      box-shadow: 0 8px 24px rgba(255, 92, 38, 0.32);
     }
     .btn-secondary { background: var(--surface-2); color: #fff; border: 1px solid var(--border); }
-    .btn-sm { padding: 8px 16px; font-size: 0.84rem; }
+    .btn-green { background: linear-gradient(90deg, #16a34a, #22c55e); color: #fff; box-shadow: 0 8px 20px rgba(34, 197, 94, 0.25); }
+    .btn-sm { padding: 8px 16px; font-size: 0.83rem; }
 
     /* HERO */
-    .hero { padding: 72px 0 56px; border-bottom: 1px solid var(--border); }
+    .hero { padding: 68px 0 54px; border-bottom: 1px solid var(--border); }
     .badge {
       display: inline-flex; align-items: center; gap: 8px;
       padding: 6px 14px; border-radius: 999px;
@@ -88,12 +90,12 @@
     }
     h1 {
       font-family: 'Anton', Impact, sans-serif;
-      font-size: clamp(2.4rem, 5.5vw, 4.1rem);
+      font-size: clamp(2.35rem, 5.4vw, 4rem);
       line-height: 1.04; letter-spacing: 0.8px; text-transform: uppercase;
-      max-width: 880px; margin-bottom: 18px;
+      max-width: 900px; margin-bottom: 18px;
     }
     h1 span { color: var(--accent); }
-    .hero p { font-size: 1.05rem; color: #d4d4d8; max-width: 700px; margin-bottom: 28px; }
+    .hero p { font-size: 1.04rem; color: #d4d4d8; max-width: 720px; margin-bottom: 28px; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 42px; }
 
     .stats {
@@ -104,10 +106,10 @@
       border-top: 3px solid var(--accent); border-radius: 14px; padding: 18px 20px;
     }
     .stat-num {
-      font-family: 'Anton', Impact, sans-serif; font-size: 1.85rem;
+      font-family: 'Anton', Impact, sans-serif; font-size: 1.8rem;
       letter-spacing: 0.5px; color: var(--accent-2);
     }
-    .stat-label { font-size: 0.85rem; color: var(--muted); }
+    .stat-label { font-size: 0.84rem; color: var(--muted); }
 
     section { padding: 60px 0; border-bottom: 1px solid var(--border); }
     .section-title {
@@ -115,32 +117,46 @@
       font-size: 2rem; letter-spacing: 0.7px; text-transform: uppercase; margin-bottom: 6px;
     }
     .section-title span { color: var(--accent); }
-    .section-sub { color: var(--muted); margin-bottom: 30px; max-width: 680px; }
+    .section-sub { color: var(--muted); margin-bottom: 30px; max-width: 700px; }
 
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 22px; }
     .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
     .card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
       padding: 24px; display: flex; flex-direction: column; justify-content: space-between;
     }
     .card.featured {
-      border-color: rgba(255, 92, 38, 0.65);
-      box-shadow: 0 12px 32px rgba(255, 92, 38, 0.14);
+      border-color: rgba(255, 92, 38, 0.68);
+      box-shadow: 0 14px 36px rgba(255, 92, 38, 0.16);
+    }
+    .cover-wrap {
+      border-radius: 14px; overflow: hidden; border: 1px solid var(--border);
+      margin-bottom: 18px; background: #0b0d14;
+    }
+    .cover-wrap img { width: 100%; display: block; object-fit: cover; }
+    .preview-strip {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px;
+    }
+    .preview-strip img {
+      width: 100%; border-radius: 10px; border: 1px solid var(--border); display: block;
     }
     .tag {
-      display: inline-block; font-size: 0.74rem; font-weight: 800; text-transform: uppercase;
+      display: inline-block; font-size: 0.73rem; font-weight: 800; text-transform: uppercase;
       letter-spacing: 0.5px; padding: 4px 10px; border-radius: 6px; margin-bottom: 12px; width: fit-content;
       background: rgba(255, 138, 61, 0.16); color: var(--accent-2); border: 1px solid rgba(255, 138, 61, 0.35);
     }
-    .card h3 { font-size: 1.18rem; font-weight: 800; margin-bottom: 8px; }
+    .tag.hot { background: rgba(34, 197, 94, 0.16); color: #4ade80; border-color: rgba(34, 197, 94, 0.4); }
+    .card h3 { font-size: 1.22rem; font-weight: 800; margin-bottom: 8px; line-height: 1.3; }
     .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 14px; }
-    .price { font-size: 1.38rem; font-weight: 800; color: #fff; margin: 8px 0 14px; }
-    .price small { font-size: 0.82rem; font-weight: 500; color: var(--muted); }
+    .price { font-size: 1.55rem; font-weight: 900; color: #fff; margin: 8px 0 14px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .price del { font-size: 0.96rem; color: var(--muted); font-weight: 600; }
+    .price small { font-size: 0.8rem; font-weight: 600; color: #4ade80; }
     .checklist { list-style: none; margin-bottom: 20px; }
     .checklist li { font-size: 0.88rem; color: #d4d4d8; margin-bottom: 7px; padding-left: 20px; position: relative; }
     .checklist li::before { content: "✓"; position: absolute; left: 0; color: var(--accent-2); font-weight: 900; }
 
     .cta-box {
-      background: linear-gradient(135deg, #1d1412, #18191d);
+      background: linear-gradient(135deg, #1d1412, #171920);
       border: 1px solid rgba(255, 92, 38, 0.45);
       border-radius: 20px; padding: 42px 28px; text-align: center;
     }
@@ -148,7 +164,7 @@
       font-family: 'Anton', Impact, sans-serif;
       font-size: 2rem; text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 10px;
     }
-    .cta-box p { color: #d4d4d8; max-width: 640px; margin: 0 auto 24px; }
+    .cta-box p { color: #d4d4d8; max-width: 660px; margin: 0 auto 24px; }
 
     footer { padding: 28px 0; text-align: center; color: var(--muted); font-size: 0.86rem; }
     [data-lang="en"] { display: none; }
@@ -158,206 +174,198 @@
     body.en a.btn[data-lang="en"] { display: inline-flex; }
     @media (max-width: 720px) {
       .nav-links a:not(.btn) { display: none; }
+      .grid-2 { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
   <nav>
     <div class="container nav-inner">
-      <a class="brand" href="#">AHMAD <span>BUDIMAN</span></a>
+      <a class="brand" href="#">TECERS <span>PRODUCTION</span></a>
       <div class="nav-links">
-        <a href="#layanan" data-lang="id">Layanan</a>
-        <a href="#layanan" data-lang="en">Services</a>
-        <a href="#portofolio" data-lang="id">Proyek Nyata</a>
-        <a href="#portofolio" data-lang="en">Production Work</a>
+        <a href="#produk" data-lang="id">Produk Digital</a>
+        <a href="#produk" data-lang="en">Digital Products</a>
+        <a href="#karya" data-lang="id">Karya &amp; Aplikasi</a>
+        <a href="#karya" data-lang="en">Apps &amp; Works</a>
         <div class="lang-toggle" aria-label="Language switcher">
           <button class="lang-btn active" id="btn-id" onclick="setLang('id')">ID</button>
           <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
         </div>
-        <a href="#kontak" class="btn btn-primary btn-sm" data-lang="id">Hubungi WA</a>
-        <a href="#kontak" class="btn btn-primary btn-sm" data-lang="en">Hire / Contact</a>
+        <a href="https://lynk.id/tecers" target="_blank" rel="noopener" class="btn btn-primary btn-sm" data-lang="id">Toko Lynk.id</a>
+        <a href="https://lynk.id/tecers" target="_blank" rel="noopener" class="btn btn-primary btn-sm" data-lang="en">Visit Store</a>
       </div>
     </div>
   </nav>
 
   <header class="hero">
     <div class="container">
-      <div class="badge" data-lang="id">● Tersedia: Remote Work (WFA), Freelance &amp; Instalasi B2B</div>
-      <div class="badge" data-lang="en">● Available: Global Remote Contract, n8n Automation &amp; Full-Stack Dev</div>
+      <div class="badge" data-lang="id">● Toko Produk Digital Resmi · Sekali Beli, Tanpa Biaya Server Bulanan</div>
+      <div class="badge" data-lang="en">● Official Digital Product Studio · One-Time Purchase, Zero Monthly SaaS Fees</div>
 
-      <h1 data-lang="id">Otomasi Bisnis <span>n8n + AI</span>, Bot Gudang Docker &amp; Aplikasi Mobile</h1>
-      <h1 data-lang="en"><span>n8n AI Workflow</span> Automation, Docker Bots &amp; Full-Stack Apps</h1>
+      <h1 data-lang="id">Alat Tempur <span>Seller E-Commerce</span> &amp; Otomasi Gudang Siap Pakai</h1>
+      <h1 data-lang="en">Ready-to-Use <span>E-Commerce Tools</span> &amp; Self-Hosted Business Automation</h1>
 
       <p data-lang="id">
-        Saya <strong>Ahmad Budiman</strong> (Founder <strong>Tecers Production</strong>, Yogyakarta). Memadukan 10+ tahun pengalaman nyata di operasional gudang &amp; e-commerce dengan rekayasa otomasi <strong>n8n, Docker, Gotenberg PDF, Python/Playwright</strong>, serta pengembangan aplikasi Android <strong>Google Play Store</strong> berbiaya server mendekati Rp0.
+        Dibangun langsung oleh <strong>Ahmad Budiman</strong> (<strong>Tecers Production</strong>, Yogyakarta) dari 10+ tahun pengalaman nyata operasional gudang &amp; multi-toko Shopee/TikTok Shop. Semua produk digital kami berjalan <strong>mandiri tanpa biaya langganan bulanan</strong> — langsung pakai di HP, Laptop, atau PC kantor Anda.
       </p>
       <p data-lang="en">
-        I am <strong>Ahmad Budiman</strong> (Founder of <strong>Tecers Production</strong>, Indonesia). I combine 10+ years of warehouse &amp; e-commerce operations leadership with hands-on engineering in <strong>n8n self-hosted Docker workflows, Telegram/WA AI bots, Gotenberg PDF pipelines, Python/Playwright automation</strong>, and published <strong>Android/React apps</strong>.
+        Built by <strong>Ahmad Budiman</strong> (<strong>Tecers Production</strong>, Indonesia) from 10+ years of real warehouse and multi-store e-commerce operations. Offline-first web apps, Dockerized n8n bots, and Android apps engineered with zero recurring server overhead.
       </p>
 
       <div class="hero-actions">
-        <a class="btn btn-primary" data-lang="id" href="https://lynk.id/tecers/xkd7eo9ry7g2" target="_blank" rel="noopener">Beli Starter Kit Bot Gudang (Rp199rb)</a>
-        <a class="btn btn-primary" data-lang="en" href="mailto:hidan.tec94@gmail.com?subject=Remote%20Automation%20%2F%20Dev%20Inquiry">Hire Me (Email / Remote)</a>
-        <a class="btn btn-secondary" data-lang="id" href="https://wa.me/6281221900326?text=Halo%20Mas%20Ahmad%2C%20saya%20tertarik%20diskusi%20otomasi%20n8n%20%2F%20jasa%20pasang%20Bot%20Gudang." target="_blank" rel="noopener">Konsultasi Jasa Pasang (WA)</a>
-        <a class="btn btn-secondary" data-lang="id" href="./CV_Ahmad_Budiman_ID.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
-        <a class="btn btn-secondary" data-lang="en" href="./CV_Ahmad_Budiman_EN.pdf" target="_blank" rel="noopener">Download Resume (PDF)</a>
-        <a class="btn btn-secondary" href="https://t.me/PJM_Yogyabot" target="_blank" rel="noopener">Demo Live Bot (@PJM_Yogyabot)</a>
+        <a class="btn btn-primary" data-lang="id" href="#produk">🛒 Lihat Katalog Produk Digital</a>
+        <a class="btn btn-primary" data-lang="en" href="#produk">🛒 Browse Digital Products</a>
+        <a class="btn btn-green" href="https://lynk.id/tecers" target="_blank" rel="noopener" data-lang="id">⚡ Beli Langsung di Lynk.id</a>
+        <a class="btn btn-green" href="https://lynk.id/tecers" target="_blank" rel="noopener" data-lang="en">⚡ Shop on Lynk.id</a>
+        <a class="btn btn-secondary" href="https://t.me/PJM_Yogyabot" target="_blank" rel="noopener">🤖 Demo Bot (@PJM_Yogyabot)</a>
         <a class="btn btn-secondary" href="https://github.com/hidantec" target="_blank" rel="noopener">GitHub (@hidantec)</a>
       </div>
 
       <div class="stats">
         <div class="stat-card">
-          <div class="stat-num">$0 / Rp0</div>
-          <div class="stat-label" data-lang="id">Biaya server bulanan untuk arsitektur Bot Docker &amp; Game offline-first</div>
-          <div class="stat-label" data-lang="en">Monthly server overhead on self-hosted Docker bots &amp; offline-first apps</div>
+          <div class="stat-num">Rp0 / Bln</div>
+          <div class="stat-label" data-lang="id">Tanpa langganan SaaS bulanan — aplikasi jalan lokal di perangkat Anda</div>
+          <div class="stat-label" data-lang="en">Zero monthly SaaS fees — offline-first &amp; self-hosted architecture</div>
         </div>
         <div class="stat-card">
-          <div class="stat-num">352+ Tests</div>
-          <div class="stat-label" data-lang="id">Automated regression tests lulus pada rilis Play Store v1.4.0</div>
-          <div class="stat-label" data-lang="en">Automated client &amp; backend regression tests on Play Store release v1.4.0</div>
+          <div class="stat-num">Tarif 2026</div>
+          <div class="stat-label" data-lang="id">Update Biaya Admin, GOX cap, Proses Rp1.250 &amp; PPN Iklan 11%</div>
+          <div class="stat-label" data-lang="en">Up-to-date Shopee &amp; TikTok Shop 2026 fee &amp; ad VAT 11% formulas</div>
         </div>
         <div class="stat-card">
-          <div class="stat-num">24/7 Live</div>
-          <div class="stat-label" data-lang="id">Bot Gudang n8n + Gotenberg PDF aktif melayani cek stok &amp; pricelist</div>
-          <div class="stat-label" data-lang="en">Containerized n8n + Gotenberg PDF warehouse bot running in production</div>
+          <div class="stat-num">Instan</div>
+          <div class="stat-label" data-lang="id">Checkout QRIS/VA/e-Wallet via Lynk.id, file ZIP langsung masuk email</div>
+          <div class="stat-label" data-lang="en">Instant automatic digital ZIP delivery via Lynk.id storefront</div>
         </div>
         <div class="stat-card">
           <div class="stat-num">10+ Thn</div>
-          <div class="stat-label" data-lang="id">Pengalaman lapangan di inventaris, logistik &amp; operasional e-commerce</div>
-          <div class="stat-label" data-lang="en">Real-world operations, inventory, logistics &amp; e-commerce leadership</div>
+          <div class="stat-label" data-lang="id">Dirancang dari praktik nyata kelola gudang &amp; multi-toko e-commerce</div>
+          <div class="stat-label" data-lang="en">Battle-tested in real multi-store e-commerce &amp; warehouse ops</div>
         </div>
       </div>
     </div>
   </header>
 
-  <section id="layanan">
+  <section id="produk">
     <div class="container">
-      <h2 class="section-title" data-lang="id">Layanan &amp; <span>Penawaran Aktif</span></h2>
-      <h2 class="section-title" data-lang="en">Services &amp; <span>Remote Engagement</span></h2>
-      <p class="section-sub" data-lang="id">Solusi cepat pasang untuk pemilik bisnis Indonesia maupun kontrak remote untuk tim global.</p>
-      <p class="section-sub" data-lang="en">Fast, reliable delivery for global remote teams, agencies, and SMB automation clients.</p>
+      <h2 class="section-title" data-lang="id">Katalog <span>Produk Digital Siap Pakai</span></h2>
+      <h2 class="section-title" data-lang="en">Ready-to-Use <span>Digital Product Catalog</span></h2>
+      <p class="section-sub" data-lang="id">Sekali beli, pakai selamanya. Dikemas rapi lengkap dengan panduan langkah demi langkah Bahasa Indonesia &amp; dukungan WA.</p>
+      <p class="section-sub" data-lang="en">One-time purchase, lifetime local usage. Cleanly packaged with guides, templates, and direct support.</p>
 
-      <div class="grid-3">
+      <div class="grid-2">
+        <!-- PRODUK #2: KALKULATOR ANTI-BONCOS PRO -->
         <div class="card featured">
           <div>
-            <span class="tag">B2B Flagship · n8n &amp; Docker</span>
-            <h3 data-lang="id">Pasang Bot Gudang &amp; Pricelist PDF Otomatis</h3>
-            <h3 data-lang="en">Self-Hosted n8n AI Bot &amp; PDF Automation</h3>
-            <p data-lang="id">Untuk toko grosir sparepart, bengkel besar, toko bangunan, apotek, &amp; distributor.</p>
-            <p data-lang="en">Production Dockerized n8n workflows connecting Telegram/WA, Excel/Sheets, CRM &amp; Gotenberg PDF.</p>
-            <div class="price" data-lang="id">Rp1.500.000 <small>– Rp3.000.000 / pasang</small></div>
-            <div class="price" data-lang="en">$250 – $900 <small>/ project or retainer</small></div>
+            <span class="tag hot">🔥 TERBARU · BEST-SELLER SELLER SHOPEE &amp; TIKTOK</span>
+            <div class="cover-wrap">
+              <img src="./assets/cover_kalkulator_anti_boncos_pro.png" alt="Cover Aplikasi Web Kalkulator Anti-Boncos & HPP Multi-Toko Pro 2026" loading="lazy" />
+            </div>
+            <h3 data-lang="id">Aplikasi Web Kalkulator Anti-Boncos, HPP &amp; ROAS Multi-Toko (Shopee &amp; TikTok 2026)</h3>
+            <h3 data-lang="en">Anti-Loss Margin, COGS &amp; ROAS Multi-Store Web App (Shopee &amp; TikTok 2026)</h3>
+            <p data-lang="id">1 file Web App interaktif yang jalan <strong>100% offline di HP (Android/iPhone) &amp; Laptop</strong>. Gantikan Excel ribet untuk hitung potongan 2026, Reverse Pricing otomatis, BEP ROAS (+PPN 11%), Matriks Flash Sale, dan Audit Katalog SKU PDF!</p>
+            <p data-lang="en">Single-file offline-first web app for phones &amp; laptops: 2026 marketplace fee presets, binary-search reverse pricing, break-even ROAS (+11% ad VAT), flash-sale profit matrix, CSV Excel import/export, and A4 PDF audit reports.</p>
+            <div class="preview-strip">
+              <img src="./assets/preview_antiboncos_calc.png" alt="Tampilan Kalkulator Anti-Boncos Pro" loading="lazy" />
+              <img src="./assets/preview_antiboncos_roas.png" alt="Matriks Anti-Boncos Diskon vs ROAS" loading="lazy" />
+            </div>
+            <div class="price" data-lang="id">Rp59.000 <del>Rp129.000</del> <small>Sekali beli · Tanpa bulanan</small></div>
+            <div class="price" data-lang="en">Rp59,000 <del>Rp129,000</del> <small>One-time · Offline App</small></div>
             <ul class="checklist" data-lang="id">
-              <li>Cek stok &amp; harga real-time via Telegram/WA</li>
-              <li>Update massal ratusan SKU langsung dari file Excel</li>
-              <li>Cetak katalog &amp; daftar harga PDF otomatis (Gotenberg)</li>
-              <li>Jalan di PC kantor / VPS murah (server Rp0)</li>
+              <li>6 Preset Tarif 2026 (Shopee Star+/Mall, TikTok/Tokped, WA) + Cap GOX</li>
+              <li>Mode Reverse Pricing (Target Margin % → Harga Jual + Harga Coret)</li>
+              <li>Simulator Iklan GMV Max (BEP ROAS + PPN 11%) &amp; Matriks Campaign</li>
+              <li>Database SKU Multi-Toko + Impor CSV Excel + Cetak Audit PDF A4</li>
+              <li>Bonus: Kalkulator Bundling/Grosir + Dark/Light Mode + Backup JSON</li>
             </ul>
             <ul class="checklist" data-lang="en">
-              <li>Dockerized n8n + Gotenberg + custom webhook proxy</li>
-              <li>Real-time Telegram/WhatsApp AI lookup &amp; Excel sync</li>
-              <li>Automated invoice, catalog &amp; pricelist PDF pipelines</li>
-              <li>Clean error handling, documentation &amp; handover</li>
+              <li>6 Editable 2026 Fee Presets (Shopee, TikTok Shop, Tokopedia, Direct)</li>
+              <li>Exact Reverse Pricing + Storefront Strike-Through Price Calculator</li>
+              <li>GMV Max Ad Simulator (BEP ROAS + 11% VAT) &amp; Discount Matrix</li>
+              <li>Multi-Store SKU Audit DB + Excel CSV Import/Export + A4 PDF Print</li>
             </ul>
           </div>
           <div style="display:flex; gap:10px; flex-wrap:wrap;">
-            <a class="btn btn-primary" href="https://lynk.id/tecers/xkd7eo9ry7g2" target="_blank" rel="noopener">Beli Template Pro (Rp199rb)</a>
-            <a class="btn btn-secondary" href="https://wa.me/6281221900326?text=Halo%20Mas%20Ahmad%2C%20saya%20ingin%20pesan%20Jasa%20Pasang%20Bot%20Gudang%20%2F%20Otomasi%20n8n." target="_blank" rel="noopener">Jasa Pasang (WA)</a>
+            <a id="link-produk-2" class="btn btn-primary" style="flex:1;" href="https://lynk.id/tecers" target="_blank" rel="noopener" data-lang="id">🛒 Beli Sekarang (Rp59rb)</a>
+            <a class="btn btn-primary" style="flex:1;" href="https://lynk.id/tecers" target="_blank" rel="noopener" data-lang="en">🛒 Buy Now on Lynk.id</a>
+            <a class="btn btn-secondary" href="https://wa.me/6281221900326?text=Halo%20Mas%20Ahmad%2C%20saya%20mau%20tanya%20soal%20Kalkulator%20Anti-Boncos%20Pro." target="_blank" rel="noopener">Tanya WA</a>
           </div>
         </div>
 
+        <!-- PRODUK #1: BOT GUDANG AI PRO KIT -->
         <div class="card">
           <div>
-            <span class="tag">Remote Dev · React &amp; Android</span>
-            <h3 data-lang="id">Aplikasi Web, SaaS &amp; Android (Play Store Ready)</h3>
-            <h3 data-lang="en">Full-Stack React, TypeScript &amp; Capacitor Apps</h3>
-            <p data-lang="id">Bangun MVP web/aplikasi Android cepat dengan React 19, TypeScript, Firebase, &amp; automated QA.</p>
-            <p data-lang="en">End-to-end web &amp; Android apps with React 19, TypeScript, Vite, Firebase, AdMob &amp; automated tests.</p>
-            <div class="price" data-lang="id">Mulai Rp2.500.000 <small>/ proyek</small></div>
-            <div class="price" data-lang="en">$25 – $40 <small>/ hour (or fixed MVP)</small></div>
+            <span class="tag">LIVE DI LYNK.ID · B2B GROSIR &amp; DISTRIBUTOR</span>
+            <div class="cover-wrap">
+              <img src="./assets/cover_bot_gudang_pro.png" alt="Cover Starter Kit Bot Gudang AI Telegram & Pricelist PDF Pro" loading="lazy" />
+            </div>
+            <h3 data-lang="id">Starter Kit Pro: Bot Gudang Telegram &amp; Cetak Pricelist PDF Otomatis (n8n + Docker)</h3>
+            <h3 data-lang="en">Self-Hosted n8n Warehouse Inventory Bot &amp; Instant A4 PDF Pricelist Kit</h3>
+            <p data-lang="id">Untuk toko grosir sparepart, bengkel besar, toko bangunan, apotek, &amp; distributor. Cek stok real-time 24/7 via Telegram dan cetak katalog harga PDF otomatis langsung di PC kantor sendiri — <strong>server Rp0/bulan</strong>!</p>
+            <p data-lang="en">Production Dockerized n8n + Gotenberg 8 PDF engine kit derived from @PJM_Yogyabot. Real-time Telegram stock lookup, Excel batch updates, and automated A4 PDF pricelist generation at $0/mo SaaS cost.</p>
+            <div class="price" data-lang="id">Rp199.000 <del>Rp399.000</del> <small>Paket ZIP Lengkap</small></div>
+            <div class="price" data-lang="en">Rp199,000 <del>Rp399,000</del> <small>Full Docker + n8n Kit</small></div>
             <ul class="checklist" data-lang="id">
-              <li>Frontend modern cepat &amp; responsif mobile/desktop</li>
-              <li>Build Android Capacitor + integrasi AdMob/IAP</li>
-              <li>Firebase Auth, Firestore &amp; Cloud Functions</li>
-              <li>Automated regression tests &amp; QA visual</li>
+              <li>File <code>docker-compose.yml</code> 1-Klik (n8n + Gotenberg 8 PDF Engine)</li>
+              <li>Workflow JSON n8n siap impor (perintah <code>/stok</code> &amp; <code>/pricelist</code>)</li>
+              <li>Generator Katalog PDF A4 multi-kategori + alert stok menipis</li>
+              <li>Template HTML Pricelist siap ganti logo &amp; warna toko Anda</li>
+              <li>Tersedia opsi Jasa Pasang Terima Beres via remote (WA)</li>
             </ul>
             <ul class="checklist" data-lang="en">
-              <li>Clean TypeScript / React 19 / Tailwind interfaces</li>
-              <li>Capacitor Android builds with AdMob &amp; Play Billing</li>
-              <li>Firebase Auth, Firestore &amp; Cloud Functions backend</li>
-              <li>Playwright visual QA &amp; automated regression suite</li>
+              <li>1-Click <code>docker-compose.yml</code> (n8n + Gotenberg 8 Chromium PDF)</li>
+              <li>Credential-safe importable n8n Telegram bot JSON workflow</li>
+              <li>Multi-category A4 PDF pricelist generator &amp; low-stock alerts</li>
+              <li>Custom branded HTML template + step-by-step installation guide</li>
             </ul>
           </div>
-          <a class="btn btn-secondary" href="mailto:hidan.tec94@gmail.com?subject=App%20%2F%20Frontend%20Development%20Project">Discuss Scope</a>
-        </div>
-
-        <div class="card">
-          <div>
-            <span class="tag">Python · Playwright · Analytics</span>
-            <h3 data-lang="id">Otomasi E-Commerce &amp; Audit Margin anti-Boncos</h3>
-            <h3 data-lang="en">Python, Playwright QA &amp; Data Pipeline Scripts</h3>
-            <p data-lang="id">Bantu seller &amp; tim operasional mengotomasi manajemen katalog, audit biaya platform, dan laporan PDF.</p>
-            <p data-lang="en">Browser automation, regression QA suites, Excel/CSV data pipelines, and automated PDF audit reports.</p>
-            <div class="price" data-lang="id">Mulai Rp750.000 <small>/ audit &amp; skrip</small></div>
-            <div class="price" data-lang="en">$150 – $600 <small>/ automation script</small></div>
-            <ul class="checklist" data-lang="id">
-              <li>Audit potongan admin riil (21–26%) + PPN iklan</li>
-              <li>Formula harga bertingkat anti-rugi per varian</li>
-              <li>Otomasi update katalog &amp; ekspor laporan PDF</li>
-              <li>Pengalaman kelola multi-toko Shopee &amp; TikTok</li>
-            </ul>
-            <ul class="checklist" data-lang="en">
-              <li>Playwright multi-viewport QA &amp; browser workflows</li>
-              <li>Automated Excel/JSON/PDF business reporting</li>
-              <li>Marketplace margin &amp; ROAS analytics scripts</li>
-              <li>Fast async communication (GMT+7 overlap)</li>
-            </ul>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a class="btn btn-primary" style="flex:1;" href="https://lynk.id/tecers/xkd7eo9ry7g2" target="_blank" rel="noopener" data-lang="id">🛒 Beli Kit Pro (Rp199rb)</a>
+            <a class="btn btn-primary" style="flex:1;" href="https://lynk.id/tecers/xkd7eo9ry7g2" target="_blank" rel="noopener" data-lang="en">🛒 Buy Pro Kit</a>
+            <a class="btn btn-secondary" href="https://t.me/PJM_Yogyabot" target="_blank" rel="noopener">Demo Live Bot</a>
           </div>
-          <a class="btn btn-secondary" href="https://wa.me/6281221900326?text=Halo%20Mas%20Ahmad%2C%20saya%20tertarik%20otomasi%20Python%20%2F%20audit%20e-commerce." target="_blank" rel="noopener">Start Conversation</a>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="portofolio">
+  <section id="karya">
     <div class="container">
-      <h2 class="section-title" data-lang="id">Proyek <span>Produksi Nyata</span></h2>
-      <h2 class="section-title" data-lang="en">Shipped <span>Production Work</span></h2>
-      <p class="section-sub" data-lang="id">Seluruh produk di bawah ini sudah dibangun, diuji, dan berjalan nyata — bukan sekadar konsep.</p>
-      <p class="section-sub" data-lang="en">Real systems deployed to production—complete with live demos, Play Store builds, and open-source starter kits.</p>
+      <h2 class="section-title" data-lang="id">Ekosistem <span>Karya &amp; Aset Digital</span></h2>
+      <h2 class="section-title" data-lang="en">Published <span>Apps, Bots &amp; Creative Works</span></h2>
+      <p class="section-sub" data-lang="id">Seluruh produk, aplikasi, dan karya di bawah ini dibangun mandiri dan aktif digunakan di dunia nyata.</p>
+      <p class="section-sub" data-lang="en">Independent products shipped and maintained by Tecers Production.</p>
 
       <div class="grid-3">
         <div class="card">
           <div>
-            <span class="tag">Production · Docker &amp; n8n</span>
-            <h3>AI Warehouse &amp; PDF Pricelist Bot</h3>
-            <p data-lang="id">Bot Telegram produksi (`@PJM_Yogyabot`) menggunakan n8n + Gotenberg 8 + Webhook Proxy untuk cek stok real-time, sinkronisasi Excel massal, dan cetak katalog PDF otomatis.</p>
-            <p data-lang="en">24/7 Dockerized Telegram bot (`@PJM_Yogyabot`) powered by n8n + Gotenberg 8 for instant stock queries, Excel batch updates, and automated PDF pricelist generation.</p>
+            <span class="tag">Google Play Store · Android Game</span>
+            <h3>Ubah Kata Berbeda</h3>
+            <p data-lang="id">Game teka-teki logika tangga kata Indonesia (15.000+ kosakata KBBI), mesin BFS anti-buntu, 14 tema 3D, dan mode tantangan harian. Gratis di Play Store!</p>
+            <p data-lang="en">Published Indonesian word-ladder Android game (15k+ KBBI dictionary, BFS anti-deadlock engine, 14 animated 3D themes, daily challenges).</p>
           </div>
-          <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            <a class="btn btn-primary btn-sm" href="https://t.me/PJM_Yogyabot" target="_blank" rel="noopener">Live Bot</a>
-            <a class="btn btn-secondary btn-sm" href="https://github.com/hidantec/n8n-warehouse-pdf-bot" target="_blank" rel="noopener">Open-Source Kit</a>
-          </div>
+          <a class="btn btn-secondary btn-sm" href="https://play.google.com/store/apps/details?id=id.ubahkataberbeda.game" target="_blank" rel="noopener">Mainkan di Play Store →</a>
         </div>
 
         <div class="card">
           <div>
-            <span class="tag">Google Play Store · v1.4.0</span>
-            <h3>Ubah Kata Berbeda (Android Game)</h3>
-            <p data-lang="id">Game edukasi logika kata Indonesia (15.000+ KBBI), algoritma BFS anti-deadlock, 14 tema 3D, AdMob &amp; Play Billing IAP, serta 352+ automated client tests.</p>
-            <p data-lang="en">Published Indonesian word-ladder Android game (15k+ KBBI dictionary, BFS anti-deadlock engine, 14 animated 3D themes, AdMob/IAP, 352+ automated regression tests).</p>
+            <span class="tag">Open-Source · GitHub</span>
+            <h3>n8n Warehouse PDF Bot</h3>
+            <p data-lang="id">Repositori open-source edukasi arsitektur Docker n8n + Gotenberg PDF Engine untuk manajemen inventaris gudang tanpa biaya cloud bulanan.</p>
+            <p data-lang="en">Open-source starter repository demonstrating self-hosted Docker n8n + Gotenberg PDF automation pipelines.</p>
           </div>
-          <a class="btn btn-secondary btn-sm" href="https://github.com/hidantec" target="_blank" rel="noopener">View Developer Profile →</a>
+          <a class="btn btn-secondary btn-sm" href="https://github.com/hidantec/n8n-warehouse-pdf-bot" target="_blank" rel="noopener">Lihat Repositori GitHub →</a>
         </div>
 
         <div class="card">
           <div>
-            <span class="tag">E-Commerce &amp; AI Engineering</span>
-            <h3>Multi-Store Automation &amp; Auto Produk AI</h3>
-            <p data-lang="id">Suite skrip Python/Playwright audit margin &amp; publikasi multi-toko Shopee/TikTok Shop, ditambah aplikasi katalog AI berbasis Capacitor + Firebase + Gemini.</p>
-            <p data-lang="en">Python/Playwright multi-store publishing &amp; ROAS audit suite for Shopee/TikTok Shop, plus a Firebase + Gemini AI catalog studio mobile app.</p>
+            <span class="tag">Jasa Custom · B2B Otomasi</span>
+            <h3 data-lang="id">Pasang Terima Beres &amp; Custom Tool</h3>
+            <h3 data-lang="en">Done-For-You Automation Setup</h3>
+            <p data-lang="id">Ingin Bot Gudang Telegram, kalkulator HPP custom formula perusahaan, atau aplikasi kasir/stok lokal khusus toko Anda? Kami siap bantu terima beres!</p>
+            <p data-lang="en">Need a tailored Telegram warehouse bot, custom pricing tool, or local-first SMB inventory app? Reach out for a fast quote.</p>
           </div>
-          <a class="btn btn-secondary btn-sm" href="https://github.com/hidantec" target="_blank" rel="noopener">Explore GitHub →</a>
+          <a class="btn btn-secondary btn-sm" href="https://wa.me/6281221900326?text=Halo%20Mas%20Ahmad%2C%20saya%20tertarik%20diskusi%20jasa%20pasang%20otomasi%20%2F%20produk%20digital%20Tecers." target="_blank" rel="noopener">Konsultasi via WA →</a>
         </div>
       </div>
     </div>
@@ -366,12 +374,13 @@
   <section id="kontak" style="border-bottom:none;">
     <div class="container">
       <div class="cta-box">
-        <h2 data-lang="id">Siap Mulai Proyek atau Rekrut Remote?</h2>
-        <h2 data-lang="en">Ready to Automate Your Workflow or Hire Remote?</h2>
-        <p data-lang="id">Kirim pesan singkat lewat WhatsApp atau Email — saya siap kirimkan demo live dan estimasi pengerjaan di hari yang sama.</p>
-        <p data-lang="en">Send a short message via Email or WhatsApp with your workflow or app goal—I respond fast with a clear technical plan.</p>
+        <h2 data-lang="id">Butuh Bantuan Pilih Produk atau Request Fitur?</h2>
+        <h2 data-lang="en">Questions About Our Digital Products?</h2>
+        <p data-lang="id">Langsung kunjungi toko resmi kami di Lynk.id untuk pembelian instan otomatis, atau hubungi WhatsApp jika butuh bantuan instalasi &amp; kustomisasi.</p>
+        <p data-lang="en">Visit our official Lynk.id storefront for instant digital delivery, or reach out directly via WhatsApp or Email.</p>
         <div class="hero-actions" style="justify-content:center; margin-bottom:0;">
-          <a class="btn btn-primary" href="https://wa.me/6281221900326?text=Halo%20Mas%20Ahmad%2C%20saya%20melihat%20hidantec.github.io%20dan%20ingin%20diskusi." target="_blank" rel="noopener">WhatsApp: +62 812-2190-0326</a>
+          <a class="btn btn-primary" href="https://lynk.id/tecers" target="_blank" rel="noopener">🛒 Toko Resmi: lynk.id/tecers</a>
+          <a class="btn btn-secondary" href="https://wa.me/6281221900326?text=Halo%20Mas%20Ahmad%2C%20saya%20melihat%20hidantec.github.io%20dan%20ingin%20bertanya%20tentang%20produk%20digital." target="_blank" rel="noopener">WhatsApp: +62 812-2190-0326</a>
           <a class="btn btn-secondary" href="mailto:hidan.tec94@gmail.com">Email: hidan.tec94@gmail.com</a>
         </div>
       </div>
@@ -380,7 +389,9 @@
 
   <footer>
     <div class="container">
-      &copy; 2026 Ahmad Budiman — Tecers Production · Yogyakarta, Indonesia · <a href="https://github.com/hidantec" style="color:#ff8a3d;text-decoration:none;">github.com/hidantec</a>
+      &copy; 2026 Tecers Production (Ahmad Budiman) · Sleman, Yogyakarta ·
+      <a href="https://lynk.id/tecers" style="color:#ff8a3d;text-decoration:none;">lynk.id/tecers</a> ·
+      <a href="https://github.com/hidantec" style="color:#ff8a3d;text-decoration:none;">github.com/hidantec</a>
     </div>
   </footer>
 
